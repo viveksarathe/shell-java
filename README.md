@@ -2,6 +2,8 @@
 
 A Unix-like command-line shell built in **Java** as part of the **Codecrafters Shell Challenge**. The project recreates the core functionality of a real shell by implementing features incrementally, providing hands-on experience with process management, command parsing, pipes, redirections, and built-in commands.
 
+[Run locally](#-getting-started) · [Usage examples](#-example-usage)
+
 > **Status:** Completed major Codecrafters Shell milestones 🚀
 
 
@@ -78,7 +80,7 @@ A Unix-like command-line shell built in **Java** as part of the **Codecrafters S
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/shell-java.git
+git clone https://github.com/viveksarathe/shell-java.git
 cd shell-java
 ```
 
